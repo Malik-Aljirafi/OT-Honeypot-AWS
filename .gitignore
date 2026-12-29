@@ -1,0 +1,6 @@
+# Private: raw logs and this list contain my own IP addresses
+*.log
+exclude_ips.txt
+*.pem
+__pycache__/
+.venv/
